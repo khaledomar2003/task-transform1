@@ -1,0 +1,147 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    perspective: 600px;
+    background-color:rgb(64, 62, 62) ;
+    background: -webkit-linear-gradient(top , gray, rgb(0, 0, 0));
+}
+
+section{
+    
+    transform-style: preserve-3d;
+    transition: all 3s;
+    position: relative;
+    margin: auto;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.7);
+}
+
+section , .front , .back{
+    width: 250px;
+    height: 350px;
+    border-radius: 10px;
+
+}
+
+.front , .back{
+    position: absolute;
+}
+
+section:hover{
+   
+    transform: rotateY(180deg);
+    
+}
+
+.front{
+    background-image: url(../image/تنزيل\ \(6\).jpeg);
+    background-size: cover;
+    background-position: center;
+    z-index: 1;
+    backface-visibility: hidden;
+    
+}
+
+.f1{
+      background-image: url(../image/cff7f3ca-06d6-4f4a-a0e0-43f7db3625ed.jpeg);
+    background-size: cover;
+    background-position: center;
+}
+
+.f2{
+     background-image: url(../image/d0c5b9e2-7ac0-4279-b061-04940e0495d2.jpeg);
+    background-size: cover;
+    background-position: center;
+}
+
+.f3{
+     background-image: url(../image/efa014cf-5f82-4cd6-8af0-f4a390229afd.jpeg);
+    background-size: cover;
+    background-position: center;
+}
+
+.f4{
+     background-image: url(../image/Laptop\ banner\ Design\ Poster\ Design\ Manipulations\ Banner\ Design.jpeg);
+    background-size: cover;
+    background-position: center;
+}
+
+.f5{
+     background-image: url(../image/Koorui\ recently\ introduced\ a\ new\ gaming\ monitor….jpeg);
+    background-size: cover;
+    background-position: center;
+}
+
+.f6{
+     background-image: url(../image/916b66d5-a23e-4716-9af2-51598486d4a1.jpeg);
+    background-size: cover;
+    background-position: center;
+}
+
+.f7{
+     background-image: url(../image/1cfeaf99-74a3-42c3-a9a7-b143ca122230.jpeg);
+    background-size: cover;
+    background-position: center;
+}
+.back{
+    background-color: rgb(209, 207, 207);
+    background: -webkit-linear-gradient(top , gray, rgb(22, 21, 21));
+    transform: rotateY(180deg);
+    padding: 20px;
+    
+}
+
+.p11{
+    padding: 15px 0;
+    color: aliceblue;
+}
+
+.i1 i{
+    color: gray;
+    padding: 20px 0;
+}
+
+.bac{
+    background-color: rgb(139, 0, 0);
+    width: 150px;
+    height: 3px;
+    margin: auto;
+   
+}
+
+.back h2{
+    text-transform: capitalize;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-style: italic;
+}
+
+button{
+    
+    border-radius: 10px;
+   padding: 5px 10px;
+   margin-top: 15px;
+   
+}
+
+.btn{
+    text-align: center;
+}
+
+ul{
+    list-style: none;
+    color: aliceblue;
+    font-style: italic;
+}
+
+.parent{
+     display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: repeat(2, 1fr);
+  height: 100vh;
+  
+  gap: 10px;
+  padding: 12px;
+}
